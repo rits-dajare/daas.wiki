@@ -1,7 +1,7 @@
 ## エンジン
 ### ダジャレか判定するAPI
 #### URI
-/dajare/judge/
+/judge/
 #### method
 GET
 #### query
@@ -23,7 +23,7 @@ statusは解析が成功したか否かの判別。OKで解析成功，NGで失�
 
 ### ダジャレを評価するAPI
 #### URI
-/dajare/eval/
+/eval/
 #### method
 GET
 #### query
@@ -43,7 +43,7 @@ statusは解析が成功したか否かの判別。OKで解析成功，NGで失�
 
 ### ダジャレをカタカナに変換するAPI
 #### URI
-/dajare/reading/
+/reading/
 #### method
 GET
 #### query
