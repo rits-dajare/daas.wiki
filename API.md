@@ -13,13 +13,16 @@ GET
 #### Response
 ```json
 {
+  status: String,
+  message: String,
   is_dajare: Boolean,
   include_sensitive: Boolean,
   sensitive_tags: [String,],
-  status: String,
 }
 ```
-statusは解析が成功したか否かの判別。OKで解析成功，NGで失敗。
+
+- status : `OK` or `error`
+- message : `success` or error message
 
 ### ダジャレを評価するAPI
 #### URI
@@ -35,11 +38,14 @@ GET
 #### Response
 ```json
 {
-  score: Number,
   status: String,
+  message: String,
+  score: Number,
 }
 ```
-statusは解析が成功したか否かの判別。OKで解析成功，NGで失敗。
+
+- status : `OK` or `error`
+- message : `success` or error message
 
 ### ダジャレをカタカナに変換するAPI
 #### URI
@@ -55,8 +61,11 @@ GET
 #### Response
 ```json
 {
-  reading: String,
   status: String,
+  message: String,
+  reading: String,
 }
 ```
-statusは解析が成功したか否かの判別。OKで解析成功，NGで失敗。
+
+- status : `OK` or `error`
+- message : `success` or error message
