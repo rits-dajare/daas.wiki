@@ -11,7 +11,7 @@ GET
 'Content-Type':'application/json'
 ```
 #### Response
-```json
+```
 {
   status: String,
   message: String,
@@ -36,7 +36,7 @@ GET
 'Content-Type':'application/json'
 ```
 #### Response
-```json
+```
 {
   status: String,
   message: String,
@@ -59,7 +59,8 @@ GET
 'Content-Type':'application/json'
 ```
 #### Response
-```json
+```
+
 {
   status: String,
   message: String,
