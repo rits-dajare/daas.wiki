@@ -1,7 +1,7 @@
 ## エンジン
 ### ダジャレか判定するAPI
 #### URI
-/judge/
+/judge
 #### method
 GET
 #### query
@@ -24,7 +24,7 @@ GET
 
 ### ダジャレを評価するAPI
 #### URI
-/eval/
+/eval
 #### method
 GET
 #### query
@@ -47,7 +47,7 @@ GET
 
 ### ダジャレをカタカナに変換するAPI
 #### URI
-/reading/
+/reading
 #### method
 GET
 #### query
