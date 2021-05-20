@@ -16,12 +16,10 @@ GET
   status: String,
   message: String,
   is_dajare: Boolean,
-  include_sensitive: Boolean,
-  sensitive_tags: [String,],
 }
 ```
 
-- status : `OK` or `error`
+- status : `OK` or `NG`
 - message : `success` or error message
 
 ### ダジャレを評価するAPI
@@ -44,7 +42,7 @@ GET
 }
 ```
 
-- status : `OK` or `error`
+- status : `OK` or `NG`
 - message : `success` or error message
 
 ### ダジャレをカタカナに変換するAPI
@@ -68,5 +66,5 @@ GET
 }
 ```
 
-- status : `OK` or `error`
+- status : `OK` or `NG`
 - message : `success` or error message
